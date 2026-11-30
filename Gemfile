@@ -10,7 +10,7 @@ gem "rake", "~> 13.0"
 group :development do
   gem "bundler-audit"
   gem "irb"
-  gem "rubocop", "~> 1.92"
+  gem "rubocop", "~> 1.93"
   gem "rubocop-rake"
   gem "rubocop-rspec"
   gem "yard", require: false
@@ -21,5 +21,5 @@ group :test do
   gem "simplecov", require: false
   gem "simplecov_json_formatter", require: false
   gem "vcr", "~> 6.4"
-  gem "webmock", "~> 3.34"
+  gem "webmock", "~> 3.42"
 end
